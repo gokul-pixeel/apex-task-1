@@ -1,0 +1,17 @@
+# Task 1 – notes
+
+Goal
+- Build a safe practice lab: Kali (attacker) + Metasploitable2 (target) + Wireshark for traffic checks [attached_file:1].
+
+What I did
+- Installed both VMs in VirtualBox and put them on the same network so they can see each other [attached_file:1].
+- Verified Kali tools: launched Metasploit (msf6) and opened Wireshark to capture packets [attached_file:1].
+- Logged into Metasploitable2 with default creds and kept services running for later testing [attached_file:1].
+
+What works
+- Kali boots, Metasploit opens, Wireshark captures packets [attached_file:1].
+- Metasploitable2 is reachable and ready for scanning/exploits in future tasks [attached_file:1].
+
+Next steps
+- Find the target IP with `ip addr` on Metasploitable2 or `nmap -sn <CIDR>` from Kali [attached_file:1].
+- Try basic scans: `nmap -sV <target-ip>` and capture traffic in Wireshark [attached_file:1].

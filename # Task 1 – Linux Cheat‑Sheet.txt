@@ -1,0 +1,22 @@
+# Task 1 – Linux Cheat‑Sheet
+
+Basic moves
+- pwd  
+- ls -la- cd <folder>
+
+Network checks
+- ip addr 
+- ping <target-ip> – test connection to Metasploitable2 
+- ss -tulpen – see listening ports (useful on Kali) 
+
+Wireshark quick start
+- Open Wireshark, pick the active interface, then use filters: tcp, udp, http, or ip.addr==<ip>
+
+Metasploit basics
+- msfconsole – start Metasploit
+- search <service> – find modules 
+- use <module>; set RHOSTS <ip>; run – typical flow 
+
+Handy system commands
+- uname -a – system info
+- sudo apt update && sudo apt upgrade – update Kali
